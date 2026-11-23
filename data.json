@@ -1,72 +1,72 @@
 {
-  "updatedAt": "2026-11-16 05:36",
+  "updatedAt": "2026-11-23 06:42",
   "tickers": [
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "date": "2026-11-13",
-      "price": 162.85,
-      "d1": -2.009745645841854,
-      "d7": -12.746460224995193,
-      "d30": -25.033370479935748,
-      "ytd": -13.565758345703504,
-      "offHigh52w": -31.930278229253418,
-      "volume": 363819700,
-      "volRatioPct": 177.8379246782952,
+      "date": "2026-11-20",
+      "price": 125.53,
+      "d1": -14.008766643897296,
+      "d7": -22.916798234871592,
+      "d30": -40.84633391084383,
+      "ytd": -33.37371911145996,
+      "offHigh52w": -47.52967902649387,
+      "volume": 626373200,
+      "volRatioPct": 225.77757125585597,
       "shortPctFloat": 1.21,
       "shortRatio": 2.71,
       "news": [
         {
-          "title": "Nvidia Stock Faces First Earnings Since Jensen Huang’s Ouster as Options Signal a Big Move - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX3NjN2ZlQWNDdWMyQmhHMVoySGRGSFVNSEFUTndJRGhMYVp1YldLRi05NzVkYVJEVUJ0S0YxLVlwd0E5QzF4WElwUUptdmlnU3JBV1lKamRyWnBMSDV4OVhtQ0cxY1BOMU01S1ppQXFZR0xsSkJiaERoODR1VGkyS1Bra2Y0dmtYLVJmYjlBak9INS1EWkFIYmFUSEdONXprQVlhTVdoc19xVXdxX1d6MGl1N0JhSDlPX05KUXh2aUlfYmg3RzRmbngxUGpfbll0NjN4WTZFYWFJTHJ1ZjlN?oc=5",
-          "pub": "Sun, 15 Nov 2026 14:09:44 GMT",
-          "source": "Benzinga"
+          "title": "Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSXJZbEJSVExtUGxySHJ5eFBaLTRFV0dTRWFjY244NWdhVTZ5cENMNXBqcVhBS08xLS1oSG5jbVJTME9QdWZKcXlzOXpTN3ZmMFZrREtNVzhHUVFMZXBmTndDUklLWFFrOGlpNTc5Y3dQR25mMjhXdGlSbl9SNVBfbFVOVXhCZTg3a3gtVUwyN1FWOVZ6NWIwRXUxZTdReG56V1MxeGdIONIBrAFBVV95cUxNN3pqQmZoNHdVc1M2SHpMWERNaDNHOUVyRGNDM3dlVzdGR19IaVdyRG5mQ0p6SzBZYlpWemdoZDN1M3NzZVpVVWpNVkFGa2ZpT3g0YVR1aFBLb0RoWm5mM0EwMkRkdmEtNndicG9iTHNLTGU4VUg4XzdPNWpDd0tYMWItNFM1NDNuMTN5OHEwbWFBNUloZEh6ekdsYW5WY2FXSHZjcmgxS3M5Tmx0?oc=5",
+          "pub": "Fri, 20 Nov 2026 19:26:29 GMT",
+          "source": "CNBC"
         },
         {
-          "title": "Jensen Huang Comeback Report Primes Nvidia Shares for a Bounce - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFZxVFh3T0hqYnIySTZ0RzRNR0FWN3FkNWxMN2NTbDI5RjlNLUo4Z05mZFEwbzR2YW52bGdzdTZjWEJEM2JvQ01Bd2ZrYXNBa0E2c1Z3SWJSQ1ZIdVZXSEJyTXo3SXVFMXZRZEFSM0xSMHJoSDJPWG9qX2xIeHpLYThFWURtaFRwVC1OU2dKUUR1Wmd5ZnhYQ21FZ3l1N2RuSzJ5cmpQSmpPQUV5S29aUngtUjB6QQ?oc=5",
-          "pub": "Mon, 16 Nov 2026 03:44:00 GMT",
-          "source": "Bloomberg.com"
+          "title": "Nvidia Stock Has A Cockroach Problem. What Comes Next Could Be Worse - Forbes",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWklQNGRTcVdjQjVORTluS1l0VEJGd2dYTlNMQnRRTnBmekdvNjMydmp6bnk2aElqbjZ1UHdBeWZkTnZXVmVfZGp6U2NVMVE1NF9CeEhwU0NUYWE1S1VUQUNwQ1JCNE9qYV8ycVU5UmdNMVFEa3hENHRVR2lqcGJ6MmV4MEJKdXlyUXotaUJGVHE3NnZnNFlQMmM5YV9WOHc0amFjbFN3Uml6eHdYaE1SOGJLcUlGZ2Vv?oc=5",
+          "pub": "Sun, 22 Nov 2026 17:37:43 GMT",
+          "source": "Forbes"
         },
         {
-          "title": "Nvidia Has Been the Market’s Golden Goose. Now It’s in Crisis - Morningstar",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc1VaLTdKSEJHUTRualBnQ3lrODR6d3lQTWE1a2Fla0IyTjIyYnB4OXRLT2tsZUthUlZXVUNfMWprcDVfazdIMWYwLUNVc1JBX2NEYUNfZG96T19kVnFQckRRWkxxVjlYMGZtdlV2bDBvTUt5M1JEZmVKdDJPaHh4YXRrQkE2VHZnZFVQM01GMA?oc=5",
-          "pub": "Thu, 12 Nov 2026 22:20:57 GMT",
-          "source": "Morningstar"
+          "title": "Michael Burry on Nvidia Board? ‘Big Short’ Investor Jokes He’d ‘Volunteer’ as NVDA Stock Sinks 40% - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFJtZzBWMnNaVnFSNUhiUkdyYkYwcVA4U05SWnMzLTBDQjRvYTVTRzlaOGxjWFIzUVhPYlhxVmJRUk85RF8xaHlqVi1XdTFIZkNUMDhCVFdpTzBSWmRpNWJpRjRaM3laMDA4Y2RkdG1aZVFPOEJOSU1XYkhSU0xRMkpqWElPMG9zYURiaEY5WWJqME5jVjBNS0Yycw?oc=5",
+          "pub": "Mon, 23 Nov 2026 03:19:00 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "ticker": "INTC",
       "name": "Intel Corporation",
-      "date": "2026-11-13",
-      "price": 59.66,
-      "d1": -2.5163413338712193,
-      "d7": 6.0056878845537565,
-      "d30": -37.44364251939768,
-      "ytd": 51.49821795133713,
-      "offHigh52w": -57.66993130838429,
-      "volume": 102322800,
-      "volRatioPct": 70.91116365186197,
+      "date": "2026-11-20",
+      "price": 51.28,
+      "d1": -7.96841770304294,
+      "d7": -14.046263978458152,
+      "d30": -40.01637611336376,
+      "ytd": 30.218378335232444,
+      "offHigh52w": -63.61572449907131,
+      "volume": 207757700,
+      "volRatioPct": 138.69116441520225,
       "shortPctFloat": 2.8800000999999997,
       "shortRatio": 1.34,
       "news": [
         {
-          "title": "Intel Corporation (INTC) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnpQcFVJaUthQUQ2YWpwS09FNXI4WXlibHhYRUJoQWFBbzFVYTQyU1VRblRudE1NeXdyN3h3RXJzWktTd25ZRkdvaWVNVU81LVZ3UzludTJ6SmlWaXFDb3JHOFJMS1hSdEtXUElxVFJucTVzN28zQVk1Vnp4cFFUbW1SQWo0U283SVg3NDRnUWVkQ2NrWDJhT2xSR2RKVHZJNmE5Qw?oc=5",
-          "pub": "Fri, 13 Nov 2026 13:00:05 GMT",
+          "title": "Intel Corporation (INTC) Faces a High-Stakes Turnaround as Server Demand Improves: Can the Stock Recover? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLV9IRVpiaHdDSk10Wld3Rzk0S0pkX2NER0dlcWY1RVZFOVZMTHdNRFhrMWFCWExVd0NzZktYTm9pc2lrSUR2bUlpVnZDNjFmbnBZakJoWEdrc1ZZcTFRQTI1Ty1zTExhb0dRUUlpcWJCblQtVnJBS092OTBvSWlySTNuYl9QMTBjME0yek1PU3JVWlJFemJaQWd0T1ZLcUU?oc=5",
+          "pub": "Fri, 20 Nov 2026 17:22:12 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Intel sued by shareholders following 29% stock plunge - marketscreener.com",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnd1QXhzVU9EX3VMelN3RWpjWEpFNVVWZ3hQX1l3MGRDbjZOS1Y3b3Yzbmd0WTRtUmtoMXpCeXlsSjRrZEJydzMwQ0NQMXNNd05LMmVZalJFQ3lxOHB4Q2VaVEFoN3FDSkp3YXJfMlN4blk5eE9lckZWQlRyRzR2aDJnQkEtbllJYWxDY3FJcDE4WFJhZldvSEJkNTMta1N5VnlMS1JQN2U?oc=5",
-          "pub": "Sun, 15 Nov 2026 23:04:12 GMT",
-          "source": "marketscreener.com"
+          "title": "Why Intel Stock Is Gaining Today - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREhXSDBoSDBTU1o3VFRkSmR3RjVxdUJRYzRCYWxxM201QmtVY2k2bktPa1QxNlRsWmptN0NQbkNPdkhSdmZvcnBESzI1OUY1MmhMMUFhTUNncWJxM1VuZEUxRHZtSlIxMk5VUGVFMUxyNjhzVEVtaVdBaTNnU1hNRg?oc=5",
+          "pub": "Thu, 19 Nov 2026 16:39:01 GMT",
+          "source": "The Motley Fool"
         },
         {
-          "title": "Intel: Wall Street May Be Underestimating Its Comeback And Nvidia Opportunity (Upgrade) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1pjTGhGMlpnTE10UndKcF9STW96MFlMTFlzSTJCMmQ5NTlObm1GNldHa2Vna0JjRkpJXzNELXJWN1ZLamY4aTR1LTRxbFRLeDl1LUJFWV9RaURIVWgtZW5JaXM1TFFwRFpDNk1wMXpmcURod2tpV1dNREotTkJhZ2lCNGw1VDFJRG1QN2lHLUR3WTRNMjUxYjZkdS11bVRVaTRjczBEWkdHdjhtbF9DY2dzWQ?oc=5",
-          "pub": "Sun, 15 Nov 2026 04:57:18 GMT",
+          "title": "Intel: The 54% Collapse Changes My Rating, But Not My Caution - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0UzYTNrbGxyWEN5UU5oc0pwdHdXZWdIbjFfSjQwVjQ4Y0RMd1l1UGlNZFVaYXU4aERlQlI1b1Q2S0xrcEI3TXozN1U0dWx3OWloU3JDVWp2N3JsX25TUENxQms0dmQ1R3QtLTZUMk5ncTRGaVFEU2dvSHpQNjJYajNhMW9SZmNLVmlJcmtRTk9yT05TRW14NmZ4UEJVLWxESTd3Q0tiSWVhaFU?oc=5",
+          "pub": "Sat, 21 Nov 2026 08:19:12 GMT",
           "source": "Seeking Alpha"
         }
       ]
@@ -74,133 +74,133 @@
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "date": "2026-11-13",
-      "price": 534.06,
-      "d1": -8.754483393650691,
-      "d7": 18.933722473677193,
-      "d30": -5.010402128799674,
-      "ytd": 138.98509627300987,
-      "offHigh52w": -17.763541065462096,
-      "volume": 49163200,
-      "volRatioPct": 144.15188662398165,
+      "date": "2026-11-20",
+      "price": 424.39,
+      "d1": -13.246384322976901,
+      "d7": -20.535142757649428,
+      "d30": -16.447144140328106,
+      "ytd": 89.90916558384141,
+      "offHigh52w": -34.65091530650519,
+      "volume": 69989800,
+      "volRatioPct": 170.59715966565048,
       "shortPctFloat": 2.3599999,
       "shortRatio": 1.91,
       "news": [
         {
-          "title": "AMD Has Two Big Catalysts Lined Up For 2027 — And Nvidia Should Be Watching, Says IO Fund - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVTBYb0F0NFVybko5LWwxX3N3VDVRc3BMRVdXWnA1T2JrNlFBcW9xYVVtaWF2dHJySFpXbjQ2R3BnX3VQQjVkTWt3cnVJUm1rSFFzLTdaeDM4aW1IQVZzdmhfMFJfcHNrc2llNTN0eFhNeG0wTUduQ0tqYVFILU5KZ2szckZGR3BleS1YM1NWVjM1T1NTN3dN?oc=5",
-          "pub": "Sun, 15 Nov 2026 05:53:00 GMT",
+          "title": "What just happened to tech stocks? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMU1BS09sWFhaUnRtWlBmMm41cFl0QW1nWXBmNFp2SURMaUdQblMteV9yZEd5NVNCcnlfNXU4Nkl1bGNBdXR6TkU3WHp0Y0hlOVR3N0c4V25Dcy1FaVVZOUVrMFZJTGFVVWRjNWo1cXY4Z2E3MFlCdGl6b2I2Q21MMWN4NWFQRThEU2h2aVctRVpucnph?oc=5",
+          "pub": "Sat, 21 Nov 2026 16:23:54 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "The Evidence Is Piling Up: AMD Could Be the Best Artificial Intelligence (AI) Stock to Buy Amid the Sell-Off - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV212VERNUTlDS3VueEZDd19WaG12V3FseS0ydmZITFhmWi1kcEpsQVVOSE43cXYyWWJUbllDUzltNGZyTWk1VWRzS2JnVE13bkNRamFTQ0hWMkZNY3NITHl6VmlUMk10cWFsODJrWGtGMjNLSEpsN3VuMzNwNi1UMEg3TEEyRkRSWi1rcTJMaHZvNFU3ODRwMFZxVmhIMzQxeFJLeHZtcGFQaWxSakZBblY0eHY2SkE2TF9TT21zYURrbDNEOWRtV1dVV29qSTBsQUEyeU91WDhwYTg4c01hdHFn?oc=5",
-          "pub": "Sun, 15 Nov 2026 13:25:00 GMT",
-          "source": "The Motley Fool"
+          "title": "AMD: Why I'm Buying This Correction (NASDAQ:AMD) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4bFFXZ0FTc09oZE9JMW1jNU5zZUtuelpHUThXdkVWcG1RY3U2b3JDTUhFclFxSk5CdFZCS1oxU3BMekVuTmtJbF93MWpmNGhESUhlUjZlX2ZYWktCYzhxRnBsdmNMOTVQcFZDN3h3NUhaVWZSTmMzTWQ0cThZekU?oc=5",
+          "pub": "Sun, 22 Nov 2026 13:56:23 GMT",
+          "source": "Seeking Alpha"
         },
         {
-          "title": "Stocks to Watch Recap: Nvidia, AMD, Microsoft - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa0dSNDBRbU83c3FhazdHN3kwUXhDbEs4MERrUndiN2YtR3pyZFNhOTJhNHhNNkFqYnVScDdCLTJzX1dFN1NTTTNkSkVfTlhKMGJmNVpfOVFOZmRfQnpCNFFwQ0R5d0NKM0dUcER1c1hqOW5WYjZ4bTVTbFEteWp6Z2hvSk5OQnNfamVKUVBMMUNKUnpCOExZelNueUoxV2tvZXhseFVmY25SY1prVDZPY2FFSlpuNm5QbWVxUUFCWHc4VVZZcDlWbE4ySGFqS1V4UU52RVhqTkMtMFU?oc=5",
-          "pub": "Fri, 13 Nov 2026 10:13:00 GMT",
-          "source": "WSJ"
+          "title": "AMD dives on short seller report of alleged China exposure - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamxpaV9pd09BZHBwY2dkTF9NMUttWDFlQS16Q2MwOFl3d3VxX1BrR0J4aEtlQXM2TG5XUlN0eXBfMExna25BSzNOdTUxNG1DdG5ZQ2NNaWtqTjJpTnQ3S25xeXpBSzk5cWp4MUExWmk3RE1GWExWalJINFNOX3FjYWphSHFsOVR1SHppYkxvU0Uyek5zU2hCcUMzZ9IBoAFBVV95cUxNelFseGlBTTJCNTlhVlhxSzVvTjd4Y29iNzkxUE9USXk5YnQ3bEVNWl9yRmpnOHVhYzhyLUp3WXQtQjRoSmVDMUVqcDR5bFBMQmxuUzJ1VnRVaTloYTlMQnhnZTZ6QU9ybDdGSzJpWjhOTjRYT3ZyVk5LSmd6a3dKbTMyU3hNckEyeU5YVHhiNmV1N0VTaDh0emN1bDJPYjZW?oc=5",
+          "pub": "Thu, 19 Nov 2026 16:24:53 GMT",
+          "source": "CNBC"
         }
       ]
     },
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "date": "2026-11-13",
-      "price": 778.31,
-      "d1": -2.5211668780698027,
-      "d7": 12.79855037081068,
-      "d30": -16.4221891541934,
-      "ytd": 146.9339993720063,
-      "offHigh52w": -35.84559613321714,
-      "volume": 27792200,
-      "volRatioPct": 90.67893584086367,
+      "date": "2026-11-20",
+      "price": 594.51,
+      "d1": -13.894037474157251,
+      "d7": -23.61526748590065,
+      "d30": -30.587628980586246,
+      "ytd": 88.61989316941077,
+      "offHigh52w": -50.99583021034291,
+      "volume": 59094000,
+      "volRatioPct": 178.14007529410952,
       "shortPctFloat": 2.07,
       "shortRatio": 0.86,
       "news": [
         {
-          "title": "Micron Technology (MU): Does a Low Earnings Multiple Understate Its AI Opportunity? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmFxb0NFNGNaVzBRdzExcGJ6a2Jremg4N1JFQk1lRHlQME04V3NnQ2ZocVlBR2RkeVpVWmwzQ3BaVmZSZjhrTFZZTndQSTJNR2hieUtXSzdaNUdraVFlU3ZUNllBRFpNTUtTZUFJeTg3TTdIWGtib0ZKZmROZGk1NHVSeERfLXZoOHNGNmY1TTlqZGpVWjl2Sg?oc=5",
-          "pub": "Sat, 14 Nov 2026 19:30:08 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Micron Technology Inc Stock (MU) Opened Down by 3.17% on Nov 12: What Investors Need To Know - TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVW1nV3ZQWl9BZ1drYWMzZEMyc0hsNXE4N2k3RjdHcE13YXJ2cFdlMnhseFhreTNidjgwcjRGU3htOU5nLVdDVE1BWVlhckFzbXZveDJjUlB0aVRPZHhYWWxLZXdPbWdIaVFGMDZfTTdrWm9pU0hTRV84MVlKS3NOWHdvMFFzczhE?oc=5",
-          "pub": "Thu, 12 Nov 2026 14:47:23 GMT",
-          "source": "TradingKey"
-        },
-        {
-          "title": "What Is Going on With Micron Stock on Friday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV21XaVk3OHBCQXdGdElzYmNzTUI1ek5pQzF2T1Z5SHRZTzd0MENiMEJBQV9ya0N1Wk91LURJTlRDa1lPZ1lvRklEOHY3QVFCU2tCM19aSENsMjRYalFsRnFxcnlZR3E5M0ZHZHVXdll2OWVRYzBtWkg5WnlDUkVHWXpkdDU1T2N2SXdFOWRDeFNndld3NS1vVEZYN2hrQQ?oc=5",
-          "pub": "Fri, 13 Nov 2026 13:12:57 GMT",
+          "title": "Why Micron Stock Is Falling Today? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0ZiQWZJMk1hcGVMQld4QlRyNlZBWmdNZk5fOGMxX3lva3JkbzR6clFfWFFCSlpQWDZzaGNiSDhmTVoyeE9DTUw3cWhmZXV2bEs3Wl9XZ3Rvdjl1ZTNYZnJVdlVSYzh1OTBnWmVQcWd6b3lPdldUQkl4MFF3eDNkUDR0d3VmMnhoX0dPbTNfVQ?oc=5",
+          "pub": "Fri, 20 Nov 2026 14:09:42 GMT",
           "source": "Benzinga"
+        },
+        {
+          "title": "Micron: A 40% Drop With A $150B Backlog (Rating Upgrade) (NASDAQ:MU) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUNYci0tTXZWVW1TbkhJbUlDLXJtWGpOdnBhN3dQVlV6cmxuWmNPdl9ia2dicjRsSHVPaTdudlVVWGplOFJMc2NEMzZrLTFwdUxTdGxRRTdRYWN0OEY0OXdxOTFiZHBDWUpJVFJyRXFNSjQtRHBOYW1MMUNGdWluV002QTlhcmRnTDVlakFKdllWRm5oYzliUkRMZUx3bS1XS0E?oc=5",
+          "pub": "Thu, 19 Nov 2026 23:19:20 GMT",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Micron Technology (NASDAQ:MU) Meets High-Growth Screen With Strengthening Fundamentals - ChartMill",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc3kyRXFHUTZBSS1wQ1dHdTFXczVQSk9vTUZzNGZHSUt3RFFTQ3NsUTRaakpKOWdiSlFaajgtTm1yY3A0Zy1UMXFlS3pjZ1BnM0NNUkJGeEpjY2RTcm5wQUlmZGR5a3RYQy1tUU1sM3J0V0dGY3FCQmg0OGREemF2dnI0bmppT3JFcXJaTmlHRlM1bEtfRWU5WGFUMV9KVFhWMFp2V1Z4VGFKY1RVN0xDaWZmVDBpMUNiMHRoSkVnYkk5Q2RrbzRqVnE5T2o3dw?oc=5",
+          "pub": "Wed, 18 Nov 2026 10:50:56 GMT",
+          "source": "ChartMill"
         }
       ]
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "date": "2026-11-13",
-      "price": 347.01,
-      "d1": -4.761767560506658,
-      "d7": 18.155200000332506,
-      "d30": 0.7783298864088017,
-      "ytd": 0.3746873559480557,
-      "offHigh52w": -27.696470285561713,
-      "volume": 31602000,
-      "volRatioPct": 117.08033256049208,
+      "date": "2026-11-20",
+      "price": 304.41,
+      "d1": -12.18519860900058,
+      "d7": -12.276304689967944,
+      "d30": -5.825388918806851,
+      "ytd": -11.94760732274358,
+      "offHigh52w": -36.572675928053734,
+      "volume": 59562800,
+      "volRatioPct": 200.66867161197024,
       "shortPctFloat": 1.11,
       "shortRatio": 2.33,
       "news": [
         {
-          "title": "Broadcom Heads 3 Top Growth Stocks To Watch - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzZWYkFHQzhQQWo1blE4TDBpYVFBYUFtR0l6UWlULVk4S0dsczE4WHY4Q1U5RXNfUG9OamU1SGRvUGtxQU50ZjZMQ0VpNnJlTnJoeXBVRGZjUWZ4Vjh3MEt5cWgtUzR4bEI1SXh3d21od253UU1CQzNIdEhlOVQ1c3k4bHFqc0hQXzBzT1c5c3g3dGpIOTdr?oc=5",
-          "pub": "Sun, 15 Nov 2026 18:07:57 GMT",
+          "title": "Broadcom Stock Falls on Report Google is Cutting AI Chip Shipments - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cd2w3NzJtb0xha0ZJazRHS09nRUVPanNPN192RmRWOGVxdW52QThWZzVwbG9VVmNpT1F6MkZaQVdjV09aMU9razJCVUpfckppUllpQWZCN3hIeHh6VkhhLWRWRC11QWRkSjhMaFlQQ1pyWVFCZ0VsQ2RiWmw?oc=5",
+          "pub": "Fri, 20 Nov 2026 17:42:00 GMT",
+          "source": "Barron's"
+        },
+        {
+          "title": "Why It’s Time to Buy the Pullback in Broadcom Stock - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWpBeTMzSmFCUXBjVTZ3VFJ1MkdhVk9ZRTRYUF9wU0N3blVkdTNrVHpzZDBFbkh4WlZReDZlLV9NUjZ0RDA4ZUt5QXBjQ3F6ZDhSdFY5VnNsMGhDdW1sRk1QNUZmMjkyZjlrcGx1MVZrd0lIWVJLTHJXRk4wc29McnV4ckhVLW9VR0Q5cTNQOWZ6VDJPT1AyVDR3NA?oc=5",
+          "pub": "Sat, 21 Nov 2026 21:30:03 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Nvidia Fell While AMD and Broadcom Jumped. Here’s What History Says Happens Next to All 3 Stocks. - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmhwWFhlaE9MSk9Za0RneWJlZ0IyYUN2aktVQmZNNTRXS3AwLXpCWmJnSFI1alg5YzVqWXRmWGRYc0xHcGwxZmJjY1dLUkF0UEdXX3BwVkxTc3pQTlV5QVB0dmluMEZBWEpHcEh6NE9HV0RuS2VQSWNpcHZyckpBeUZrWFU3VUg5MjZKU25qdVpXeVVfeG5WREdtQVRGVjJPVTd0ZzVsTnk1endSZ2NianFPeHpKNnVnNWFaX3V6YTRmdU1OMWx1LS1xWHEwdjRqOEp0bw?oc=5",
-          "pub": "Sat, 14 Nov 2026 21:35:00 GMT",
-          "source": "The Motley Fool"
-        },
-        {
-          "title": "Broadcom Stock Jumps as Nvidia’s Leadership Crisis Raises a Billion-Dollar Opportunity for Its AI Chip Business - Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOakJ6UHRvMjNXS2RoaXRvdWdYUXJmMmdEYnM1aGZOWTJGNlpITEVmcU1SdjNVZDlONHB6eDZxazdla1VVYUNvRzQzY1M4eXM2dzBEaTNCQXRyRDNaYUdjNmo3al9PanBJRXQzN2dOWnk2cG1fUHpqT09nR3pGSGJWdWRrMm9ySWk0eWhCU1NHbm5OTzdISzJXeVVJZDVKSVR3SEQxY0E1VUx2RDBfZ3FpLXRaWU9sNGVIQ25uMjJYcDlkYmphUVdGazVTWVQ0OXI2b2kwYjluVFh6S0FMU3lfOXdudzRqTjVhbVE?oc=5",
-          "pub": "Sun, 15 Nov 2026 14:25:25 GMT",
-          "source": "Barchart.com"
+          "title": "Broadcom Inc. stock outperforms competitors despite losses on the day - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQi1UMXRpeGE5SkttRDZwbmJvMldhNXVBR0RVbXNxNVc5UUdsYVdRZDhqR29ZX3lGS21sN1FqQ0JEZVhHRW1XMk9xWEhZWkx3QVZvQkU4ei1UTkdqQnk2UUxMNzYydFl5U3p4RUVQd2NwTjlDSzBBU3ZQbU5Ib3NEbmJsSlpkUWM3aWRZRFVYaTJZNGNZcktqMmRFeS1PVmFtZHVuTC00dDNwVUlLbjFiNEd4TjY2bFBOb0puRzEyd0hmNDFmaDkw?oc=5",
+          "pub": "Fri, 20 Nov 2026 21:30:00 GMT",
+          "source": "MarketWatch"
         }
       ]
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufactur",
-      "date": "2026-11-13",
-      "price": 398.73,
-      "d1": -1.6671137169476324,
-      "d7": 6.203390260353703,
-      "d30": -5.570157256050178,
-      "ytd": 25.73611034257106,
-      "offHigh52w": -17.923009261940713,
-      "volume": 10712000,
-      "volRatioPct": 73.49530362814288,
+      "date": "2026-11-20",
+      "price": 318.71,
+      "d1": -9.480532031582822,
+      "d7": -20.068722525627436,
+      "d30": -22.70886704556766,
+      "ytd": 0.5024792434037195,
+      "offHigh52w": -34.39481279054676,
+      "volume": 37170000,
+      "volRatioPct": 223.3061508819158,
       "shortPctFloat": 0.66000004,
       "shortRatio": 2.78,
       "news": [
         {
           "title": "Taiwan Semiconductor Manufactur (TSM) Stock Forecasts - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3RBYXRLRkYybXlwaHhOSWF0WUtFcnZzZ3pVXzdMeXRYcFU3anlxWjRmaEtoeHFoSWVJUnlSOVFOenREcWJFdm13aGk1R1Y1M3BVZWZqWnp3ZnJybjFFWDQzb1oybnJkdFNBd3FpdUozS21aUVJrcEFKMWw3X0JBUEdVMUpyb2c3a2VUYw?oc=5",
-          "pub": "Wed, 11 Nov 2026 01:24:19 GMT",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGYxakpEc2pJQjFHdkFSc3U3ckpOajc2Q3p6TmpBdVFRVzlSTGtHcVhkQmVMY3pQSjJBMWI1WDJBcDJSbHc3LWlCdFp5VFNYTmUxUjgyS1RrcUpkV1g4b2R0MlVEckdWZ2MwYkNVWVFVdXU2QV92b28ydUV3OUMzX21GeXczZGJvY1VtQXRB?oc=5",
+          "pub": "Fri, 20 Nov 2026 04:21:06 GMT",
           "source": "Yahoo Finance"
         },
         {
           "title": "Taiwan Semiconductor Manufactur (TSM) Stock forecasts - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmxKRUtIc2ZiaE54ZnRyc09uOTVLRVNUaDVDWU5rdDhCUU93SlVRcGZKSFUzXzA4SHFBbmdqLUhyaFZ4ZzlrQUtpSHNuR3A0ZWpEV2J3cnNwSjVFQVcwcUtNNW0tS1QzX1pCVkxjRG5zV1BJX09qMWJHbU5uVVc1MnAzbmNTOWFjOGF4MGluNnM?oc=5",
-          "pub": "Fri, 13 Nov 2026 06:27:24 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeGJzSWktQ0VsZ1FGblpqS3pWNXA0ZXA5dFpabVhUMmV2OW9pUnRGZnhMYk5Sek9lUnY2a1pZeG5uU0VWZlk5c3dBMHVVNElETmVDVUNLeFFFcG8wSlhxOHJ4enNxLUhGM1doaEdVZmE4UHZ4VWFpelp5dnM4cWlvQS1TT0ktN01GNGI0ekNzZm8?oc=5",
+          "pub": "Sun, 22 Nov 2026 09:29:19 GMT",
           "source": "Yahoo Finance UK"
         }
       ]
@@ -208,85 +208,85 @@
     {
       "ticker": "AMAT",
       "name": "Applied Materials, Inc.",
-      "date": "2026-11-13",
-      "price": 370.5,
-      "d1": -2.74314526110373,
-      "d7": 11.354892594580225,
-      "d30": -13.839214998288218,
-      "ytd": 38.290030407635456,
-      "offHigh52w": -48.70039066240209,
-      "volume": 11937400,
-      "volRatioPct": 140.2493080836308,
+      "date": "2026-11-20",
+      "price": 302.63,
+      "d1": -10.710172772373417,
+      "d7": -18.195421983323268,
+      "d30": -19.30188330706214,
+      "ytd": 13.127575481089204,
+      "offHigh52w": -58.03456858919675,
+      "volume": 14169700,
+      "volRatioPct": 167.78643188737092,
       "shortPctFloat": 1.83,
       "shortRatio": 2.04,
       "news": [
         {
-          "title": "Applied Materials Stock (AMAT) Rises After Topping Q4 Estimates - TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWJWb2ZWRTdjYVZIWjdnR2dPVVNmN1Nyc0h1TFZWSWh3b01NSEhBd1NwSUl1MjI5a1RkQTV5aGdkcTFyMExZTjB5VWtJdG9SZmxEbnFWaTNjSWxmdFVqUzdqLUNEVzBKdk5QX3RONnIxTGhYV1pneUZZNU5OVXN3aUFoWGV4b0N3Vk1sZFU3Vk1CbTFa?oc=5",
-          "pub": "Thu, 12 Nov 2026 21:09:13 GMT",
-          "source": "TipRanks"
+          "title": "Applied Materials Is Still Up 35% This Year. Will AMAT Stock Hit $300 or $400 First? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1MtdWE4ekZsZWpLdTFEVkpJX01JUDBXUXk2X3JXNUVIdjQyWFZsRU1jcUxRajhnaklGem5YQWJ2ak1ETGpINUhfd3NiR2M4R2lCQnl4RFFtazlYb2dHTnA5WnZobjZUVnItZXZrV0xoMFZBd25Zd3hFeHFzT1lZLXgxaF9KX2ZZWW5iRllQOWI2VjBWNGl2OWR5bmFzcUVlZzhwZnM4Wm1GZ0JhcjBBbDA0NjRlVWYxYzg0ZWhQZEM?oc=5",
+          "pub": "Thu, 19 Nov 2026 19:02:00 GMT",
+          "source": "24/7 Wall St."
         },
         {
           "title": "Applied Materials Inc. stock outperforms competitors despite losses on the day - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWRCMzRMbkZzSnlUbTVNdmVZZG8yUGRCaHRkUGxxMVBQazBkcEgwLXVMaDZCbmNxYmNTUzAwY1dENmxLYXN6ZFFKemZ6VGZ1dzJpUjEzZkxycTNNaVdac1hsQVl5SVp0ZXZqbFFPV0szcGZkU2szdndnbmVHeUxMenoweEVSY1F1UlZoZXRXdVZJUVpyd2RQOEg5d2hrak9tLS1kWWhnSUFOY2haQ2Q1Zm0taTRueGtJbjlvQ3VDOEVWZHdZQm9KdjE4LUpYZWw3b1h3REx6YlZGeXBEY29KZ3ZxdUdHMU5jS0lF?oc=5",
-          "pub": "Fri, 13 Nov 2026 21:32:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWGwyQXEwY3E5Rmp5clJrT3pYSDctVnBIcHItMmtubkp1dUVORHZILVFzbk5ONDBJV2wtcHlieXdwaEx2YmpIbHU2SUY1aE16NmQzcEJEYlg5cDhHYzJtUkRlcDV6N1FQMnJqWUM2cVRlTmtseVg1TlBQdU9memZpV2lTT1JvNHdpYjZESzZvczJVOFFpVUJPelhmUElzeDU3N0JjSy1DMjdxQmZYaFFqVDVUeGMzRG9KNi1ubFE0bGhrdDRYYlFWbndMbndtNUVfeHIw?oc=5",
+          "pub": "Fri, 20 Nov 2026 21:30:00 GMT",
           "source": "MarketWatch"
         },
         {
-          "title": "These Applied Materials Analysts Slash Price Targets Despite Strong Q3, Raised FY Outlook on >30% WFE Growth - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZS1EWlFKVkJCbUNsY1JHMTNIXzdINmFjSFNZRzB2MERwb3RkVVdDR1d2NnVHWjVKMDAwRTd6WWRqbDlZeEZrTzZyaWRqek5NR091VThkcWF4S2NnVkEydTBlU3didzM1YnNibFRXeWx6bWY3em1keENnUnhPQmlTR21yRmZwdFVJWVItUVU4eWlDV1Y5RXBIcXVJNTlUd2tCZ3lGei03REtUcU54SWZxempCaXN2aVRYT2ZHdDNfWmJYTjJOb2JKcjE4VVlOT3NQZzlaUTByTnVPWEgyQTI2d3JaZ04?oc=5",
-          "pub": "Fri, 13 Nov 2026 17:03:42 GMT",
-          "source": "Benzinga"
+          "title": "Applied Materials, Inc. (AMAT) Stock Forecasts - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT1VOTzJkUFc3NGxBa0FTRUxuYm8tSXJCQjNmY0pSTDdnVVZrdzk3TzRPbTh5Wk50QzE4QU9DS014c01uYlhSNGJfRWg2N0preEpRT2VsN1F1QVVrZlNmd0pzN3N0anVaUS1WR21DT3c0eUZxMG5hWFRjcGdYZllBYkdKTzh5YkJUUkJ1Vw?oc=5",
+          "pub": "Sat, 21 Nov 2026 12:48:26 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
       "ticker": "LRCX",
       "name": "Lam Research Corporation",
-      "date": "2026-11-13",
-      "price": 225.92,
-      "d1": -3.362135619553963,
-      "d7": 12.712031239865663,
-      "d30": -18.57564869653553,
-      "ytd": 22.441620660448546,
-      "offHigh52w": -47.808829191227,
-      "volume": 11025600,
-      "volRatioPct": 80.63789365536816,
+      "date": "2026-11-20",
+      "price": 183.27,
+      "d1": -10.020615248061715,
+      "d7": -18.878361474042805,
+      "d30": -20.36932038551731,
+      "ytd": -0.6733510825071898,
+      "offHigh52w": -57.66166707404228,
+      "volume": 23736700,
+      "volRatioPct": 174.04994916115913,
       "shortPctFloat": 2.21,
       "shortRatio": 2.66,
       "news": [
         {
-          "title": "Lam Research (LRCX) Lost About 34% in a Month. Here’s Why Bernstein’s Rasgon Still Likes It - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDFLQVMtT05MYnRWWlJCbnh1LS1NX1FIWk1YNnoxUERiYUViRHJYZ2R5XzlneXBrcVNNSDR0NjVUYnBBNUNRaUxHME52YkhyaGlKU3NuM0h0c3dEdkxWYVlINmo0RHRGcmZFUkJWNWVzc3Vud0VCTHl4M1RURzg5UjRKT2lpS2ZFRTN3b0ZEbTRFX2hT?oc=5",
-          "pub": "Thu, 12 Nov 2026 23:15:52 GMT",
-          "source": "Yahoo Finance"
+          "title": "Lam Research Corporation (LRCX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fYnRPaFY2SlJHZUQ0dTJIZUY3LWNzTF9FNmxmYUZiZnpXM2dpVFFRRjYyTW5SV3B4djYwS21fbVphSDU4MUQ2blBUbmo2V09ISHc?oc=5",
+          "pub": "Sun, 22 Nov 2026 09:38:10 GMT",
+          "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "What's Going On With Lam Research Stock Friday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONnhxVURpbUUteXEwYzFnb0xydDZpXy0wb015YkpDYUd0NzB6ZGhPZXE1Umpnb3RSRXQ5WS1ZbTl3U3oyNExOMXU4RThpaGpQVXEycFJGbkdPaWE1QXVnMlBHclA5ckhxREZWU2Jta0N4RXA3dEdFRk9jR3Bub3F5SEFCckc5OE4yOFpFMVRHWUdHU0psM3hEMFhXbWExR2lrd3c?oc=5",
-          "pub": "Fri, 13 Nov 2026 16:59:54 GMT",
-          "source": "Benzinga"
+          "title": "Lam Research Corporation (LRCX) stock price, news, quote and history - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TbkJIb2JLWWtUUGdSNEZodTJYWjZXUGt1cHJxUm1iWmVUVmh2dzRjemFMTmY4eEJ3YTdNY09WekR3eFpkeUZjLWxIM1pWT3pUTmc?oc=5",
+          "pub": "Sun, 22 Nov 2026 08:53:57 GMT",
+          "source": "Yahoo Finance Singapore"
         },
         {
-          "title": "Lam Research gains 10% amid broad semiconductor rally (LRCX:NASDAQ) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVJ0Tmo5Rm5KaE10LW9STHZZZWhUZUx4WmZqMzloLV9UdHhHb0RjeVpZOE12ZEVvSlZlSWx0cGdvU1FpYXhhUnRWUWJLb09TNjV6U25XNHczX1BoMnhRZ2JncUxjYlNrYkRIQXRTWnpJZlUwMEJFLXVrZTYya3hOeVFidTY0TVhPM2czLXUzZ0FObDE0?oc=5",
-          "pub": "Mon, 09 Nov 2026 21:50:00 GMT",
-          "source": "Seeking Alpha"
+          "title": "Lam Research Corporation Announces Participation at Upcoming Conference - www.marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbTVpRTVJaUtsaE5BNDcwVG9RSlUtWk9xbmZhYUtOcnFrWENvZDZtUkVqRFI0VjM2dHRNaVV6LTF5Wk5zdFVabklvSjhkbS1uc1lFOV91cnhBNWNpTmtBd0NOZmpRVEhIWW94RVRFWnQ2cVVYN1FXYzR6SnFjbTlVcUtuLXp1ZTVvdXh3bG9SVFZoMTlJM3RMV2tYdFZ3X2FnbzRJYU9EeUtPdWJ5dGtzUW05M2RFVTFpM2Jsd0VSNEUwdw?oc=5",
+          "pub": "Tue, 17 Nov 2026 21:06:10 GMT",
+          "source": "www.marketscreener.com"
         }
       ]
     },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V. - New York Re",
-      "date": "2026-11-13",
-      "price": 1495.16,
-      "d1": -0.13091542053358385,
-      "d7": 4.9419220340191305,
-      "d30": -9.671988477166316,
-      "ytd": 29.26194158578792,
-      "offHigh52w": -24.64870341101878,
-      "volume": 1364400,
-      "volRatioPct": 80.70689373496555,
+      "date": "2026-11-20",
+      "price": 1266.22,
+      "d1": -6.63471344258636,
+      "d7": -15.312077519659583,
+      "d30": -18.753098295376535,
+      "ytd": 9.469252886754997,
+      "offHigh52w": -36.18655628256614,
+      "volume": 3289000,
+      "volRatioPct": 179.74548482798104,
       "shortPctFloat": 0.3,
       "shortRatio": 0.75,
       "news": []
@@ -294,34 +294,34 @@
     {
       "ticker": "MRVL",
       "name": "Marvell Technology, Inc.",
-      "date": "2026-11-13",
-      "price": 156.76,
-      "d1": -4.676194943212153,
-      "d7": 11.019828537459087,
-      "d30": -35.01907190460663,
-      "ytd": 75.6620826786672,
-      "offHigh52w": -50.436768546682366,
-      "volume": 23688400,
-      "volRatioPct": 79.51091784579572,
+      "date": "2026-11-20",
+      "price": 122.28,
+      "d1": -11.692064922857547,
+      "d7": -21.99540503686065,
+      "d30": -45.281246649955996,
+      "ytd": 37.02449609730933,
+      "offHigh52w": -61.338402054196294,
+      "volume": 40302600,
+      "volRatioPct": 126.24577809473504,
       "shortPctFloat": 3.4799999999999995,
       "shortRatio": 1.18,
       "news": [
         {
-          "title": "Marvell Technology, Inc. (MRVL) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlZURGo0T0RqS09icGlLMFRTNzNKUXM2QVFOVkRBVk1HeUY5c2VnRkYwN2hFRFJ6MkZzR3paR3hzYjNjbk9RbVZiejhrRkV0YTY0NGdYMVJneFVoU0oyOElwbTNtdWhIMEhONTZrZU5JSVByMlR3ZXJxZGpENjd5bWdDNUpOWXlza0VHc0FWM1pPZDFERDZ0djRsdnFrRU9NRWlvUUh3?oc=5",
-          "pub": "Thu, 12 Nov 2026 13:00:04 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "What's Going On With Marvell Technology Stock Wednesday? - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1BFOGNEYzFQQ0NXV1B0OEN0bXpTRDA0b2hMa3hWOE8yR095NENZZEdONHJnalBNeTZlenk3MDQyVExnT19XMTJQODkyd0NGUTV1MjNxTW54Yk5DNmVTN0FhYThVQUdRWm5WMnUzMjdxYXFQMTczWkJMLVAyajZHZ19NdkdJTkFUeGMwcHFSeFl2cE0zdG9JdDlvZWRpS1lreVBCWmxBVDhCUjFqZ1E?oc=5",
-          "pub": "Wed, 11 Nov 2026 15:56:38 GMT",
+          "title": "Marvell Technology and Lumentum Selloff Raises Questions Over Pending Merger - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG9rMlpETGVhQUZ2czVXNFdRLUtFb3NQVENUNGNCTksxcUJkTExtMWxtZ0tfVk1tRHJub1NLQWRSd0x0c0JQRU1XZWU0R3pmTDNtQ1FKQ1ROTnMwQzJOSHljNThaRVlLSU1SamZUMHB0bGpXdlBuUjh1X3g2SXFNSElSSDNPWXdyMHJzbGhKczlsOEdYaDltR0kzWlQxVmRSSVEtWmV4YjQ2dXg2Y1ItMENQQnNyS1BPNGE4Y25hNlo3VlFLUTlzVTdCWklFQQ?oc=5",
+          "pub": "Sun, 22 Nov 2026 19:15:05 GMT",
           "source": "Benzinga"
         },
         {
-          "title": "Marvell Technology Inc Stock (MRVL) Moved Down by 4.38% on Nov 12: What Investors Need To Know - TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmhhaFdnNmFFbGdNSFdna3JNS21Heldnbno1OF9uYmhxVENxcWw1bG1IOV9DNWxLNkMwY3VoTEQwMnNxWWF2NUJOdWNGb2tpQ1hhTDBVcmd4SnZrd29kLUN2MkhMdVpqR3ZtQ3FITVB6ZTR2cnItMzhBSWtlaVZBaGFvNVI1NmNBRVJr?oc=5",
-          "pub": "Thu, 12 Nov 2026 15:15:27 GMT",
+          "title": "Marvell Technology retreats 11% as tech stocks suffer (MRVL:NASDAQ) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXBOdUtVbDFQd0FfZUhjbHpWeFB4VWFrQm9hUEtUenZKNHRQdnVhbTFtWG9uWEdQTWxaZEVEbmNDSE93dFJKenIycU1JaFIzZ1BuZW1BR21fRnBNZTE2Tm5EUGxkQjlqNmxKUHI5MkVDak51ZmlRVzc3QXJqTzZBU2JzYi1fUG9MMlhfR0RYQVRINlNX?oc=5",
+          "pub": "Fri, 20 Nov 2026 20:07:18 GMT",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Marvell Technology Inc Stock (MRVL) Moved Down by 3.99% on Nov 19: Key Drivers Unveiled - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVpkaFhDczdUcjBPR1lPRExPUFR2OU1ub1gzRlZKZjdWNEVuSmtraFpqT3RMeVRzZlNjUEEtamY2YWZLOGw0YlMta1RkY1RqMUxtcXFBaHVNUmNsdHplSDhYSmRwSGNrOU01eGJlUzFZdHZBN0xfTHptTGNwRmtPYVJneWhuVHJuWGM0?oc=5",
+          "pub": "Thu, 19 Nov 2026 20:15:30 GMT",
           "source": "TradingKey"
         }
       ]
@@ -329,336 +329,344 @@
     {
       "ticker": "GFS",
       "name": "GlobalFoundries Inc.",
-      "date": "2026-11-13",
-      "price": 41.47,
-      "d1": -2.6982584232804974,
-      "d7": 7.379602194823964,
-      "d30": -14.950773896172798,
-      "ytd": 12.920971922636593,
-      "offHigh52w": -53.71947521976105,
-      "volume": 2780600,
-      "volRatioPct": 50.39309872258018,
+      "date": "2026-11-20",
+      "price": 35.56,
+      "d1": -8.680013797174679,
+      "d7": -14.251265187958694,
+      "d30": -18.007834334651072,
+      "ytd": -3.1717052966770076,
+      "offHigh52w": -60.315035536571834,
+      "volume": 4977300,
+      "volRatioPct": 104.7058022132577,
       "shortPctFloat": 14.850000999999999,
       "shortRatio": 1.39,
       "news": [
         {
           "title": "GLOBALFOUNDRIES Inc. (GFS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyeVFiTjB4NkdlaFlocDZYZzVHQW1LdHVSbUxvb2x0T1Y0VG94WnRGMWgyZV96WnNsRFZyd09lbGxfdnZidGZvREJFYUpQUjZF?oc=5",
-          "pub": "Fri, 13 Nov 2026 21:35:40 GMT",
+          "pub": "Sat, 21 Nov 2026 02:08:38 GMT",
           "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "GLOBALFOUNDRIES Inc. (GFS03.BK) Interactive Stock Chart - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uUnZqS0c5ZlZJSV9VVWRNSmdtY18zaWlhNERNRVprTklrUFBZRlhWVTJ0WWMwd2lBZjB2VU80WUpxZl9xT3NudnEzRU1uNEZuaE16VjY4SjNETlU?oc=5",
-          "pub": "Sat, 14 Nov 2026 21:29:26 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Is It Too Late to Buy GLOBALFOUNDRIES Inc (GFS) After 5.5% Rally? GF Value Says Undervalued - GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWVd6M21uNGJQcXRSNThBZ2NNb0V0ZnRBOXQ1M00ydmo1ckZEU0xta3hSTmJtQjg1M29oTE5MNy1YTW5xMkdtUU5EdE9xd01OUG54ME40YWtYUUY5QzNyRVlVeTRoaGZRamVCbXlyVXV6anZpRTNlSWM2alo2ZE1RVnc3anYtTWQ3U3RpZnRqSVRXaGN3ZzY5S2Zoel95aUZnd0xZeU9fVVFSTmhtVDl0Z2llazhNYkQ1Yks5bVB4a19USW8?oc=5",
-          "pub": "Wed, 11 Nov 2026 23:47:52 GMT",
-          "source": "GuruFocus"
         }
       ]
     },
     {
       "ticker": "AMKR",
       "name": "Amkor Technology, Inc.",
-      "date": "2026-11-13",
-      "price": 36.11,
-      "d1": -2.7209007289751064,
-      "d7": 10.024378263617661,
-      "d30": -18.024968817772034,
-      "ytd": -15.455362919547188,
-      "offHigh52w": -61.32928603048124,
-      "volume": 2152100,
-      "volRatioPct": 36.474004440402005,
+      "date": "2026-11-20",
+      "price": 30.24,
+      "d1": -11.397600865096857,
+      "d7": -16.25588684579158,
+      "d30": -22.560818535384808,
+      "ytd": -29.19883713400869,
+      "offHigh52w": -67.61555353582594,
+      "volume": 5283500,
+      "volRatioPct": 91.5093997271712,
       "shortPctFloat": 20.719999,
       "shortRatio": 2.38,
       "news": [
         {
           "title": "Amkor Technology, Inc. (AMKR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94cllHNTFiUjlldTBDdE8yYWJ0WkU4eEJNZnZGTURzc2xqWXVrclM2bHd2NHZFMDZLV19aMVNLMTBIWTFnT1hTRzlVSzh2UlR4Q2c?oc=5",
-          "pub": "Sat, 14 Nov 2026 02:22:24 GMT",
+          "pub": "Sat, 21 Nov 2026 03:19:03 GMT",
           "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "Here is What to Know Beyond Why Amkor Technology, Inc. (AMKR) is a Trending Stock - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdEd1WEl2bjNmOTFkRTZFLVlGQk1CWHpsTUcyMHBZcGU3cVpFQzUyQWdSUGNWbnotRHQ1d0xBWndpNjd4dnZsVUNVQmtXOFB3Q1hnaWZ6M0hsR2ZpY2FzbjZkeGk2WlBEYVliLVJ4VXZYTTRSRDdrTEhIYUFtYTBab0wxb0c2QmhtYXBpQ1IwWnk4MFNqZ0dhblk1NHhydw?oc=5",
-          "pub": "Fri, 13 Nov 2026 13:00:05 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Amkor Technology, Inc. Tokenized Stock (Coinbase) price today, AMKRc to USD live price, marketcap and chart - CoinMarketCap",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUC1LV1kxcjVyU1BrU0hDMmROVVpVa2liaVZlejZKbnFxQ1ZzN0J5QUdNX2xBbEVlNlYzcEVoNmxYamQwZ2QzaU4zSmJDTldEMmtVNlI2UlVxNG1oUVdibTZlb1hYa0xtUlpnQ1YtUnpVSjM2N2w1TFUyWFEwYko5OXpqeGN5VFY3S3lR?oc=5",
-          "pub": "Sun, 15 Nov 2026 21:46:46 GMT",
-          "source": "CoinMarketCap"
+          "title": "Amkor's Computing Business Gains Momentum: Is More Growth Ahead? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkRaY2E4cE1waXFtNmJBelRBYldmZDBpMEZ5cTY3OFdpdnRkQWRRRzhPb1I4SFJnTDhuclpSZUxsdnBVZTR2b0ZJbnF4ODkxRVl5dktKY1FwOEJBc0hfR0tSdXdmVW4tQU5Od0ItZHBkNVNKaEhmM0M3bGdFZl8tNDRCdlFuTTJ0bFRRVEZqMVV0alVOUWlzdUxUMmI2MGx5b05WNGdFWHM2MlNBSlVrazUyLWZQOTBmUVE?oc=5",
+          "pub": "Thu, 19 Nov 2026 15:32:00 GMT",
+          "source": "TradingView"
         }
       ]
     },
     {
       "ticker": "ARM",
       "name": "Arm Holdings plc",
-      "date": "2026-11-13",
-      "price": 190.53,
-      "d1": -4.630093130703616,
-      "d7": 9.111215271442518,
-      "d30": -22.165936514983244,
-      "ytd": 66.0681541048542,
-      "offHigh52w": -56.644517707188605,
-      "volume": 5491800,
-      "volRatioPct": 95.71327794975642,
+      "date": "2026-11-20",
+      "price": 152.2,
+      "d1": -14.093809041467786,
+      "d7": -20.117567877305653,
+      "d30": -27.55830912577236,
+      "ytd": 32.6592804802216,
+      "offHigh52w": -65.36658628597817,
+      "volume": 10619600,
+      "volRatioPct": 174.6770600638517,
       "shortPctFloat": 10.71,
       "shortRatio": 3.29,
       "news": [
         {
-          "title": "Arm Holdings plc (ARM) Was Bought Back After a Sharp Sell-Off: What’s Driving the Renewed Interest? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcEVaTUZzOW9DOVBURGJWSjhQQ0hrMzUwNy1TcXl0MzhfaDVEQjdCU0YtMURqbHVtVGdYV0U0TUloSFZIaXBHR1NCdWFWWWRKLTN3MXlJQWNZMGNfVUE4QmJaTlB2TFV4TTljeDJxaThyY2xYVDlwNk9mY1pURGM4dktoSlUtMHh1WWNicXI3cU9Hd3g2WW5N?oc=5",
-          "pub": "Tue, 10 Nov 2026 16:21:37 GMT",
-          "source": "Yahoo Finance"
+          "title": "Arm Holdings plc (ARM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyeER6a21ibHl2VXFmY1cydUhIN0wxd0dvVzd3QkIwS0gxZU9PcHJKN0IxMUY3bWZnaWVPQjJjcjNVQ3F6NzFPQndWWlNtZWUy?oc=5",
+          "pub": "Sun, 22 Nov 2026 02:13:22 GMT",
+          "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "ARM Holdings PLC (ARM) Stock Price, Quote, News & History - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DUjZFdFJ3MVltZ2tXamxXQU5WVzZHbDYwWFJkZVdiUVhWU2FraE42WEsxb2d2TzFOc1drZEFHV3ViWGhHalE4VHNR?oc=5",
-          "pub": "Sat, 14 Nov 2026 00:58:00 GMT",
-          "source": "Benzinga"
+          "title": "Arm Holdings slumps 14% amid broad technology selloff (ARM:NASDAQ) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlE1cEFtMGVRUGRncG5BTHUwa05pSFJyVTB1VS15aWJmSDRaQWhzNk1hWjNMMXlYd1FKQ3hwUkhBWEs1WEVUNFRsTW43MWxaQXlHcW02S0d3SFZyVFlJNVFOLVlJTFdkaEVsX1c2d3cyelBtdzZyeUlEeWNlTDV6emhDRjZUaDBqU2hfSmhabGdNZG9TRWo0WHlBMHU5RVU?oc=5",
+          "pub": "Fri, 20 Nov 2026 21:16:15 GMT",
+          "source": "Seeking Alpha"
         },
         {
-          "title": "ARM Stock Gains 4% Since Q2 Earnings: Is it a Buy or Hold Now? - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV3FKcVc4ZHFGNmZrSVJCNlB2WFZLUGpYb0ttMEh0Si1vODZiN2hCRFEyaXlqbWp2c0d4NVdUdXcyTTV0bVpYa3NLdUdydjZMOHR6dzZNVGJUTkcxV0RuZmtGXzFEenA5c1liNHM0ZDZ5WGszWHVZUFlTdENpR1cwVzlObTZ4eXB3Qk1tbE12RHF3Q3AzaDljbnVtcG1GOGRvRWF0bWdZc2t6Y3BJWEluTVg1eDB2QQ?oc=5",
-          "pub": "Fri, 13 Nov 2026 17:41:00 GMT",
-          "source": "TradingView"
+          "title": "Arm Holdings PLC Stock (ARM) Moved Up by 3.26% on Nov 18: Drivers Behind the Movement - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN25Wdkp0QkZfT2xISUdTS2dNUXh6eFpqeU9ULVhsTWtsOFI0MnhOdGZHTmIyUkdRWDBwTmQxT1FQZkY4eWJfSGdMUVhZeTFHS0VqVFNxTnROd3FxZTNqaS1fUHREQ3Nwb2d4c0cyY3hWWlJQRzVtb2tuNUMyVUNsNWdkdHlnRXpfd3c?oc=5",
+          "pub": "Thu, 19 Nov 2026 00:09:34 GMT",
+          "source": "TradingKey"
         }
       ]
     },
     {
       "ticker": "SMCI",
       "name": "Super Micro Computer, Inc.",
-      "date": "2026-11-13",
-      "price": 26.87,
-      "d1": -0.4446051608091417,
-      "d7": -6.57162508556044,
-      "d30": -23.425475285295107,
-      "ytd": -13.210589038067866,
-      "offHigh52w": -46.442093243157345,
-      "volume": 45243100,
-      "volRatioPct": 94.37334833869132,
+      "date": "2026-11-20",
+      "price": 21.65,
+      "d1": -9.186243792116278,
+      "d7": -19.426874051605168,
+      "d30": -35.794784001259806,
+      "ytd": -30.07105859577244,
+      "offHigh52w": -56.8467203334853,
+      "volume": 48309700,
+      "volRatioPct": 105.67478284926925,
       "shortPctFloat": 12.68,
       "shortRatio": 2.15,
       "news": [
         {
-          "title": "Super Micro Stock Falls as DOJ Probes Smuggling Allegations - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUU5xdzdDaDRfaGRad25xQjVXLWtySXQzS2g2azV6LWVLTFpiVEtsald1c2g4ZlFMQzhacG5RZnpVMHJaNEZ3Z0F5azBHMzdfb3RzOEc2ZE4wajZsNE4zNFpVajNDWm5FN0hUdElad0JkTThENGhERmxuRnBSb1R3WA?oc=5",
-          "pub": "Thu, 12 Nov 2026 20:19:00 GMT",
-          "source": "Barron's"
-        },
-        {
-          "title": "Super Micro Gets Swept Up in Spreading Nvidia Scandal. Says Megaspeed Was “Never a Customer” - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOTRXNVBqY2xXZm9TYVZ3WUxpXzVIMUZHYm95ZzI2dWZMVDJiMEplUklhdS0yNEdyMm4yZjVPdHBVRzhEc0Q5c3hEZ3d0eWRVcF9RTmxndDIwNFd3aU55bHVBZHEyWl9VMUllRS03Zm9vYm5abGFnMWJpY2hRNzBLT2VBbVZSZEZvbkRPTWxuX1BINm1ZQmNkcHdGZFJwZw?oc=5",
-          "pub": "Sat, 14 Nov 2026 16:32:49 GMT",
+          "title": "Wall Street Sees 82% Upside in Super Micro Computer (SMCI), but Margin Risks Remain - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGxTWkM0c0d4aWRzZzlxaGIybzlPXzEwdFJTSy1lUWR4LXRJS0FPWWhoWC03dlBxTUE5N3RJX2dpb1FBOUxXZ185dk8wczN1ZjU0UUZGV053VjNMdmp2UElxT0FUUFIzQ3U2QldsenJYVXV4RHpVS2pqQ1NuOTY3T3U2ME1TU2VnTVh0Z2l2eTd4VHpRZEE?oc=5",
+          "pub": "Sun, 22 Nov 2026 16:52:21 GMT",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Super Micro Computer: Explosive Growth, But Broken Cash Conversion (NASDAQ:SMCI) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjhTRnFSNUo4WktsUGFfZ3JmcXprS28xa25nTDE1eTBONzZvZl9qcVVhUXBkRk1sU1RUZ3ZJNW5vRUsyQ0ItemlwVmJmSTdwZlZXRUVmSUhVbVF5UjJSVEVuNzlrQ3VGanRRUl9PeDZJZmJTbnZSRFctSmt2NnhHQlJadjJDcHVGc0ctQU1sSVFvaGJKaFlPU1pmMDdUcmotT2lPeC05X1c?oc=5",
-          "pub": "Sat, 14 Nov 2026 17:14:17 GMT",
+          "title": "Super Micro Computer: The Market Has Gone Too Far, Strong Buy Upgrade - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOREZoR2NnNkF2WU9DYU00UWx5TVJqNWRhdXJUMjYxNzV0NWFxdHdEWEhaenRkMzh4bE1qZ3BZbW9PaldNTjJrRE81OHhFTXJ3aURBd0QwOHgxNTNmWWxISTFNbWNxeENmV0REZnZ0TGhVNE9FQmhFNnB4U20tdHUtakhvRHVzcGxvY05zcG5SWlhRR0hpb0lQdXoydXlkN3F5em9zRDdCMTFfMUlG?oc=5",
+          "pub": "Fri, 20 Nov 2026 04:59:00 GMT",
           "source": "Seeking Alpha"
+        },
+        {
+          "title": "Super Micro Computer (NASDAQ:SMCIP) Looks Undervalued on Decent Value Screen - ChartMill",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbHRFdEhyOE5KZ2FQSmxBWmFMVUFSU2sxMHB6TzBRM3ZieHJUUUROVUFiQ243NnlpUlBNZ2FkcFAwV2dUcGh0Vk5DUHRMSE9nZHZTbUJWYktrZGpHbDMtVnZxQjVvdG9WYlpCU0xqaFRiQ2JKQmJOaXQwc2VYQ1RiNlU1aXkxZUlkT1JFNy1GTm04a1h3dzlSUmpPRHVia1JyTzlYWE55aUJSVlFkNFBTZjl2UUsycUZQS2hkSElaaXNLbzBC?oc=5",
+          "pub": "Fri, 20 Nov 2026 09:00:49 GMT",
+          "source": "ChartMill"
         }
       ]
     },
     {
       "ticker": "DELL",
       "name": "Dell Technologies Inc.",
-      "date": "2026-11-13",
-      "price": 344.53,
-      "d1": -7.17730788713734,
-      "d7": 4.870179301570765,
-      "d30": -27.119871385110926,
-      "ytd": 172.42813959603893,
-      "offHigh52w": -41.36518503668325,
-      "volume": 9598200,
-      "volRatioPct": 131.22470716298352,
+      "date": "2026-11-20",
+      "price": 278.02,
+      "d1": -11.044992188988301,
+      "d7": -19.304562738013065,
+      "d30": -38.62016082988945,
+      "ytd": 119.8370784717198,
+      "offHigh52w": -52.684379677594606,
+      "volume": 12578600,
+      "volRatioPct": 163.41240706578427,
       "shortPctFloat": 3.5700000000000003,
       "shortRatio": 1.63,
       "news": [
         {
-          "title": "Not Nvidia. Not Micron. This Artificial Intelligence (AI) Stock Will Be 2027’s Biggest Winner After the Latest Tech Sell-Off - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRU1IeW81VlhpbzZhNmR3VVFHYUU2WEt3clFPZk5CaDdZWllfMWtfY095ZThtRkhqMlIyVDBtb2lZRFNMeEE2dnp1VVQ1cFFjaFdURVJ1NXZTbkhfM3lDR2JObEtwZEdhc0NPWWFSdFpPd1VobGFnYmhFQnQtQ0xYNG45VmFmNmxtdHg0c2tiU0d0Ti1sVVJkTUl4RS1fYUNSTmJrWHdTd2NaQjlCYzJ5anFwWFF2WkgtYnpUbm1BOVdDLWNMb2ZrRjRpamM1dGVVYWpXU0RrWjMzeDlTQzF5RWNoYWgzMVNCRElZRnBWQzlSZ3AybFE?oc=5",
-          "pub": "Fri, 13 Nov 2026 15:44:00 GMT",
-          "source": "The Motley Fool"
+          "title": "Dell Technologies (DELL) Has 83.7% Upside Potential After a 37% Selloff - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1ZVZHJWMVVsd19qR0VCRHMwdjZyRzZ1eWYxT3NMWk9fclM5Sjk0WUstX0tiZXZXcnkzbFZHRUY4bG9zOUFVTnN5SGgzQ3RzNUJRYmpYTXFVdFpCd2NCdERTTkhRZ1dnYUd6V3RfOUdnMDZ6V25SQ3N3QXNpUjZUTzl6MHZYaTUySGhUcENyeThNYmdsa0E?oc=5",
+          "pub": "Sun, 22 Nov 2026 16:53:08 GMT",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "Dell Analysis - Is DELL Headed Lower? - Dell Technologies (NYSE:DELL) - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0lyMHo5SFlwM1pwblZ2Njk0TEJfajBieVJ6bnRMTW96bm92S011UVh1UllERXhEdjh0N2dUVUp0OWZvT2pONUYySXVibjVONkdpQ3EybDZXQWhaWUZ0WWhJTk12ZTRIb3lRVDg4R1ZUSFAtWGZsQW5oYS1VSDdqMDJnV3JYNmFrY3BYRlMyMnRNbkhmRFk3RTBOZVJqQWhDcXVMLQ?oc=5",
-          "pub": "Sun, 15 Nov 2026 18:46:15 GMT",
+          "title": "Why Is Dell Stock Falling on Friday? - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdEtWQ0F3ZDUyY0xIOUZZd2NCVmZaN2Q5UTlJeWQ0Z292X2JQOVh1S0VPUHE2dXNYeV9WaW5vUDhFR3B4emtYVTJ0YUtPbVh4ZzlsN05HNnZqdzZ6Z2gxR1pqcEhfdWxBRkF1RVNhSkZXSl9JYkFaNVVpX2JhVVdGYVBVUXdreVA1TG9YR0pQM1N2ZzR1eGdhYUdKbEg?oc=5",
+          "pub": "Fri, 20 Nov 2026 14:23:57 GMT",
           "source": "Benzinga"
         },
         {
-          "title": "Dell Technologies gives back some recent gains, falling 8% (DELL:NYSE) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbC1LOE1KNUhOTno2WUhxVDIzeVdCczQ1LXRrbmtTOHNkem9ZZFFBcWx3djIxczlUSWxCcXBsbk56NDk3NHdaX0t1Z3dFcTFwSHJOMm4yRGpteW11Vm1qT1ZvM25MSnJUWUpOR3NXczFUdklLSkNjSEJRUXFCbndaZi11bnZHY3VGS3BmZkxEbnFBYTczYS1DcGpB?oc=5",
-          "pub": "Fri, 13 Nov 2026 15:20:16 GMT",
-          "source": "Seeking Alpha"
+          "title": "Dell Technologies Inc. Cl C stock falls Friday, underperforms market - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZktLdW1yMlN2eFZjNXhObUQ0bkItZ2FIYmQwUG13UTVvZGRla1NGZVVXUWo0OEFic3Z5Z2kxLUVSaUloMFM0WTVsVnlpSjlyTnkxbmZFemhvdWs5MGdWX0NUTnVVQWdpZ0FjQ2NCbnk5c3RFelhyUTRJSENaWDNnNFd5Y05JNUJiWXppMU1aMGFiUGNUZkswZUh0d2RjVG1oNF9fN0lMNjRHazFaUzFYVE9LaFhMZUtGVzBtVElwXzhGaTdL?oc=5",
+          "pub": "Fri, 20 Nov 2026 21:30:00 GMT",
+          "source": "MarketWatch"
         }
       ]
     },
     {
       "ticker": "VRT",
       "name": "Vertiv Holdings, LLC",
-      "date": "2026-11-13",
-      "price": 202.07,
-      "d1": -3.6109483340341364,
-      "d7": 10.505308241139598,
-      "d30": -5.904536752401047,
-      "ytd": 15.147033786964514,
-      "offHigh52w": -46.26648550534992,
-      "volume": 5401100,
-      "volRatioPct": 64.1176517142043,
+      "date": "2026-11-20",
+      "price": 166.24,
+      "d1": -10.13568270891957,
+      "d7": -17.731479453833987,
+      "d30": -15.005875246310207,
+      "ytd": -5.270238850670383,
+      "offHigh52w": -55.794232587791704,
+      "volume": 11988400,
+      "volRatioPct": 139.29240702779416,
       "shortPctFloat": 2.8800000999999997,
       "shortRatio": 1.65,
       "news": [
         {
-          "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdWtzZHk2QlhaNXIyd3BYV3VqYno5MW5paGZPVkNsalVlRFZBNGhmbVlDNDdXUW5qTlhwT29tUUMyWXBVM01IZVo4MFk3bkN2Z0FuVHdDLWI4ZlBvaTFtWC1sZ2tUUC1FWFhoYzY5eG5sQkpCb0VoZnBfS3lOeW1fOE9tOENMS2xYSjJoSw?oc=5",
-          "pub": "Fri, 13 Nov 2026 02:11:59 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
           "title": "Vertiv Holdings, LLC (VRT) Stock forecasts - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObU1adlNidGxQZDE0WG9wUnNOTk5HWHFrdUpvMWZzQW9VUjNXbFpkaVp0TENEMkFoQ1lSV2tfN01ncElKWXRxU1ozeEJ5SzltMWd6S1VrWUJDRHoxTWNBWHpKdk95RFlreERwX19sY245MFMwMWFSLXVkU3ZmT2N6dU52U2hWMnJSTDhwV3d0Q2U?oc=5",
-          "pub": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDdUalo1d244b0d0N25SdXB1RDhSN2I3bWxqNF9LS1lnczU0OERPUGxJdi0xaElQSkdLNGxXOFB3VS1HNlllQkhGaEo3SFpaM2tjbGdVdGRzZ0RFQndqdjBjd0Q5WEFiU1lGaDJZZE5MUVZBSWdnb2dnaU5fMjdKU3Bnbzg3U2pOT2ZLc1V2VDA?oc=5",
+          "pub": "Sat, 21 Nov 2026 19:13:54 GMT",
           "source": "Yahoo Finance UK"
         },
         {
-          "title": "Vertiv Holdings, LLC (VRT) Stock forecasts - Yahoo Finance Singapore",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTh4c3FuSExzUS1MRzdlZVVCRk5ZV1d5V2J6VGZvNm1PcG9VTFgzRVhicWpQemo1Sm9IMmJ1Z3BWTHAxLWtseFpMRTkxS3VMSmN5WUg3OHZVUmNjcjVjRFNpaWVWVlEyTDNtN0NKdFlURHRrWkZpLTVwRk9qLXF3UG4xcUd0R0dZakc2a2tBZlA?oc=5",
-          "pub": "Sat, 14 Nov 2026 05:46:56 GMT",
-          "source": "Yahoo Finance Singapore"
+          "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM05GVUpnZ2U2YVF3SGZBaTNYamZ1a1FpNk13MVM5dTgzMU04bUpXU2ppTG1lb2doalZQQUtwVjFWTWRTUmVVQ2xMYzBMWHp1T1NnMWN1bjBvUDFpb1JZNlZvd3hWSGNsN1NvOFQ5ZkQyX1ZFeHF6SjdRbjZoWVl0WHFLLTMzOERHcm56RTczWQ?oc=5",
+          "pub": "Wed, 18 Nov 2026 20:16:09 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     }
   ],
   "autoNews": [
     {
-      "title": "US to widen AI chip export controls to seven nations, curb China remote access - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMy1RTTlQM1phT2puYkhHSmVJVExldDE2dkhINF9FV3hTVjNreVlDc2JJRm5aS2g3eHp1NklXZi1Lbk1GS21TVU1GamxyREtqb0VUMXV1RTU3dkZ5TVAxMXRXdWNTc195NGZtNjRWeV9kakNvckRLbkdLaXNPWVYycHJXUk5Xa3gw0gGcAUFVX3lxTFBrYU9OdmQ3UGhzaGthSUUzclJMZldLbHEzR3RXbU82MHgtTVFJX21mWVVmalNlbVFKZUJUVTFjMHJLa1BVUkZkdzZSQ05sMmVJaWVad05HUUxkRHh2bmpIUFRCRVJuMzMwUGpqaFhyVW1HNnptMWszVXcxMFdaOVdaeFo1cGtRUWV5UlQ3elp0cXFRbVNVUmxtemdEaw?oc=5",
-      "pub": "Thu, 12 Nov 2026 07:05:00 GMT",
-      "source": "Chosunbiz",
+      "title": "US lawmakers push for tougher AI chip rules amid China export crackdown - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXZHdlYtQnFTY3k3TmNsR0JUZUxubmk5X2tkaFVxUTAwZkVIQTdwVWJudFdkcGQyRHlPTjRXUGNpelJ6eWs4ZmdVR0VwYlJSUFpuakZoVjlHRUNRN2ZJZElGUEg3YjZobVJvcFlJUXFBZ3QtOWk5OFZ4Qzd4YjZRZzZ3cUQ4SlYzaHU3THI0eF95TGVLYmJXSmdrME81dVFnVEpaSWZscThXVm9CNDNIYmxmZmZlZTTSAbwBQVVfeXFMTnBNanFqR2o1aFlhRVZHZDhObk5HbGNTQ3docVRMeTd5ZEczcHYzSVM0bDdFS2VuRC0yTUtZaFdQWlQxb2xfMTh1YllfV2VKeWpWdDBYcF9BSVVyTkR1X1JtU3ExY3JTdzFJMkF4MmNnWEsxRW00ZEdmdzQtMm41d0hHcU9WdUZ3WVNFQTFHbGxkS2F3TW9sNXBFcnVOci1QRmdVMHE0NWVOS0JmWmxEM05SSEM2aWtXUnB6cjc?oc=5",
+      "pub": "Fri, 20 Nov 2026 22:31:12 GMT",
+      "source": "Al Jazeera",
       "category": "수출통제·미중",
       "lang": "영어"
     },
     {
-      "title": "Nvidia Crisis Prompts Scrutiny of Lutnick’s Role in Chip Policy - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDVreDlTUVZLbjBNRGZmNkxwcmMyNWN2UnZKNzdpMnVSQ0tlUUdGa2VzOWhQZnpOWFVXZEFoa3g2Rm1WbnlvNFpjVElGdUZwVXpGbkZLdDlQWmN6ZGtUY2RNSUNuR2FYNmcwbElSZ0p5aVg5ODFvcTg0TEJNa1FGRHVwMTVhSmNfdmFvZkxrTEdkai1tMThtbkVuX2l2THV1NWxucldhekVDR3c3aFE2RFVpZEM?oc=5",
-      "pub": "Fri, 13 Nov 2026 14:45:10 GMT",
-      "source": "Bloomberg.com",
+      "title": "U.S. tightens controls on remote access to AI technology amid Nvidia fallout - NPR",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWZfUU1JVEVmLVN3WGtNQi1GejRsTHFIeFBIamVtcDMzNGg0WV96R0VFSGF4ODYzYkZhQVVJWGFsT3pmT1RDZXFMUkJ0Z3pEdFYtVlZIOGRYM3pETGwwVEQwM1IyZlNBajJYOVdvLWc3MVdzVE9zN04tSDZoZGk0V21YSEpoWmE0SnNoMQ?oc=5",
+      "pub": "Mon, 16 Nov 2026 18:49:26 GMT",
+      "source": "NPR",
       "category": "수출통제·미중",
       "lang": "영어"
     },
     {
-      "title": "SK Hynix Accelerates HBM4 Expansion, Enters Equipment Procurement Talks, Targets Mass Production in First Half of Next Year - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xNVlxOW1nOXM0RnhmYVpIdWlTQjJ0NDZwZXR6TTlHNXd2Qk5JaE1fNUw1aWYxVUozLVlqWDhXX2dZbXZ0QzM2YzE4bHVpSXE1alpxeGRTbWh0czhKcktkcTdlLUxjQmpPWkF6dlkyZDcyQy1zWHc?oc=5",
-      "pub": "Mon, 16 Nov 2026 02:05:00 GMT",
-      "source": "BigGo Finance",
+      "title": "The Nvidia scandal fuels tougher China chip rules as Commerce targets Singapore and Malaysia - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb3Y3alpwX1pWVjZwQUM4WTBBdjRlemVCZFJjeFNUSC1jd1BIQXV3MzMxcDduSGViNjJxTktOYUxlMXpPbXE2MHk1alFvZF9KNnY3T0RRRGZrR3JiRTRuWUdpUE52b3VMYlYxUW1FdnZod21oc0lPQ3g2UDNXTUFHdExSc1p1YlFENTZ4Mjczaw?oc=5",
+      "pub": "Mon, 16 Nov 2026 16:58:00 GMT",
+      "source": "Fortune",
+      "category": "수출통제·미중",
+      "lang": "영어"
+    },
+    {
+      "title": "Is SK Hynix the Better Artificial Intelligence (AI) Memory Stock Compared With Micron? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTUcyc3pkRE5xS1ZGeWl5N2RJTGx5ZWV4SF9FdmtVeEtkdm1tS0J5UTdOalJ6NXRvQzd5WGVBN1NvMjJUUFpNQmNydEI4eFNSVGFCMWVNajY5cVhYdU9ubFN4TWdFbkoyNXdlNk01c2JxbzVrLTd0YXJwUWM1QW5NY21qbFhnRjR6ZnNrQkRqZkRnWVNaYVNReUk2azltcXoyb2p3RGROVHBrSmxSdUllajZSTC1vUXRsd09Ld2VWT1VtcUVoWHBuREtoM1hnRktJbUNoQ1FKelJ1TFJES0hBRGpwY1E2dEI0Z01xNDJ2by05aFdCNzRPX0xkUzk?oc=5",
+      "pub": "Tue, 17 Nov 2026 22:09:24 GMT",
+      "source": "The Globe and Mail",
       "category": "메모리·HBM",
       "lang": "영어"
     },
     {
-      "title": "High Bandwidth Memory (HBM) Market to Reach USD 69.75 - GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOQ1NCb2Z5MWFZbWc3RVpMOFBWc3BUSXk4ZkhhdFRRTzVFVHVIUzhaUVAxVmdneVdnekc3UC0zdFlyaXlyZXh0SFBvaGxiQ2gyLXFlMVZ5SldkUFY5T3E2X2JTQlFFNEs3dDVJOFN0YW5KandleENSangwTHlhcHVfek9RREVwbnVfbTJkTk5EUzBEcjZWQUtiQWVjc1NneW1PTWdpMUhmWWdnZ2owUGhnekFsVWdqeGxwYzB0MVBwVV9ZRzZTYThuU3VxY3VpR1NVcEU5a2Jqdk5ibHVRVk1qNWl6ck5TX2VscXBiOF9BTGxET2xrNmY2TE1oYUxjRk9tR0w0OGYzVV9TalZzMkFwRF9jTEFyREJSTm9SMU9JTmhqZXdCMEZJVHJR?oc=5",
-      "pub": "Thu, 12 Nov 2026 15:00:00 GMT",
-      "source": "GlobeNewswire",
+      "title": "HBM4 Memory Price Forecast: TrendForce Sees $3 to $5.50 Per Gigabit Next Year, Up From $2.05 Now - Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbmZQV0VESVZBQ1p3X0hSYjloY2VVbnVsMnN3R1ZFb0J5MEgxeFNtUGdHR25fM3I5UUZXTS0wMHRncjdBZnFfUEFsR2VHNXk0LWZlNkJ3Y1NLSkJlM1Z6SDFRZWRwb0xZaC1KVlE5LXBMMWFfZDJ5UzBkb0RHYko2UVFzc0dwcXRtWl9YVnFBTDNKRlpSYl96eEdzanZFVy1jdnVVZnlGNFk0T2FsVWlybUNXMi1ERGxjcldYX0s4T3JQYXhnMllrTF9tNHh5dw?oc=5",
+      "pub": "Wed, 18 Nov 2026 23:35:02 GMT",
+      "source": "Tech Times",
       "category": "메모리·HBM",
+      "lang": "영어"
+    },
+    {
+      "title": "[News] SK hynix Reportedly Plans New HBM4 Equipment Orders, with P&T6 in Focus Despite NVIDIA Uncertainty - TrendForce",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTGtLQnFrNG1wTDQ1dENSbW1jTUg3Rm9SeE9Ca1RkdENHa0NqVUs0RUpXVEV6b0JNVzlVWnN1OFZKc1hyZXNKMmU2RDV4M1ZzMnh4ekN3TUJ5YnE1YVQ0TV92QUIzOUg4aTlGaHZJZ01mRW5nckFVVC1JQVFwR0NYeFc2d24xd3d1SEJRQ2dtTVgxM0hzb3U3dS1YY0p2bVg4SWIxTXB0X0w3UGF4SDRUU3dVOGUyUkY0QU5vZW5Hc2NVZ2JBUmlPcU9TQmZrSVpPTC1ZcFlJbDZfbVhTWVE?oc=5",
+      "pub": "Mon, 16 Nov 2026 08:25:13 GMT",
+      "source": "TrendForce",
+      "category": "메모리·HBM",
+      "lang": "영어"
+    },
+    {
+      "title": "Semiconductor Foundry: U.S. Chip Tariffs and Production - Kings Research",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnSVM1Rjc3eXNETEpfQ0RpMDREVmpjNjdmNGt2X01DaXNkRkJFeWJmN3U2aW91VmhCY0dyY1VsRVVhTFdoZ1N6R1lwc3ZqWVZzSUtWSERHT0xlNnMtYTlzLXZSYlV6OVQ0cnZFdTVkVHF3LUJURXZiYW01NFQ?oc=5",
+      "pub": "Fri, 20 Nov 2026 13:43:33 GMT",
+      "source": "Kings Research",
+      "category": "관세·정책",
       "lang": "영어"
     }
   ],
-  "summary": "이번 주는 NVDA가 젠슨 황 스캔들과 대중 수출통제 강화 우려로 7D -12.7% 급락한 반면, DRAM 슈퍼사이클(4Q26 계약가 +10~15% QoQ 전망)에 힘입은 MU(+12.8%)와 서버 CPU 점유율·출하 호조를 등에 업은 AMD(+18.9%), 장비주(AMAT·LRCX)가 반등하며 리더십이 메모리·CPU·커스텀칩으로 분산됐다. 하이퍼스케일러 Q3 capex가 2,019억 달러(+107.6% YoY)로 사상 최대를 기록하며 AI 투자 사이클은 여전히 강했다. 다만 의회의 수출통제 추가 강화 기류와 NVDA 리스크가 지정학 변동성을 키웠다.",
+  "summary": "이번 주 반도체 섹터는 전 종목 급락(NVDA 7D -22.9%, MU -23.6%, TSM -20.1%)으로 AI 랠리의 급격한 리레이팅이 진행됐다. 트리거는 엔비디아 젠슨 황 CEO 스캔들·사임과 러트닉 상무장관 책임론, 그에 따른 초당적 수출통제 강화 움직임이다. 동시에 미 상무부의 '원격접속' 규제 신설과 TSMC·삼성의 대중국(스마트폰·16nm 포함) 선적 중단으로 대중 봉쇄가 비(非)AI 영역까지 확대됐다. 수출통제 격화는 '미국의 제조패권 회복' 가설을 뒷받침하나, 거버넌스 쇼크와 AI capex 버블 우려가 베어 리스크를 키운다.",
   "scenarioProbs": {
-    "Base": 45,
-    "Bull": 22,
-    "Bear": 25,
-    "BlackSwan": 8
+    "Base": 40,
+    "Bull": 15,
+    "Bear": 30,
+    "BlackSwan": 15
   },
   "hypothesis": [
     {
       "dir": "up",
-      "w": "중",
-      "txt": "美 의회, 대중 반도체·장비 수출통제 추가 강화 공감대 확산",
+      "w": "강",
+      "txt": "미 상무부 '원격접속' 수출통제 신설로 D:5(중·러 등) 대상 역외 데이터센터·서버까지 라이선스 의무화",
       "tag": "실제",
-      "note": "마이크 존슨 하원의장이 통제 강화 컨센서스 언급, 황 스캔들이 촉매. 제조·기술 패권 회복 드라이브 강화 신호",
+      "note": "12M TPP 임계·역외 클라우드 우회 차단까지 포괄, 봉쇄 레짐의 질적 확장",
       "isNew": true
     },
     {
       "dir": "up",
-      "w": "약",
-      "txt": "대만, 핵심 반도체 소재·장비 대중 수출통제 입법 추진(워싱턴과 정렬)",
+      "w": "중",
+      "txt": "TSMC·삼성이 신규 규칙 하에 대중국 선적 중단, 스마트폰·16nm 등 비AI 소비자칩까지 영향 확대",
       "tag": "실제",
-      "note": "무역법 개정·처벌 강화 공청회. Chip4·동맹 축 강화에 부합",
+      "note": "면제 축소로 설계사 기반 우회경로 차단, 공급망 분단 심화",
+      "isNew": true
+    },
+    {
+      "dir": "up",
+      "w": "중",
+      "txt": "젠슨 황 스캔들로 초당적 통제 강화 압박, NDAA에 라이선스 심사·동맹 동조 강제 조항 추진",
+      "tag": "실제",
+      "note": "통제가 행정부 재량에서 입법 제도화로 이동하는 신호",
       "isNew": true
     },
     {
       "dir": "down",
       "w": "중",
-      "txt": "TSMC, 2nm 램프업으로 대만 현지 공급망 성장 재확인·파운드리 집중 고수",
+      "txt": "엔비디아 CEO 사임·러트닉 책임론으로 통제 집행의 일관성 결함 노출, 섹터 전면 급락",
       "tag": "실제",
-      "note": "첨단 제조 중심축은 여전히 대만. 미국 리쇼어링의 실질적 무게중심 이동은 제한적",
+      "note": "거버넌스 쇼크가 'AI·리쇼어링 내러티브'의 급속 리프라이싱 촉발",
       "isNew": true
     }
   ],
   "cycleSignals": [
     {
       "name": "HBM/메모리 가격",
-      "status": "green",
-      "summary": "DDR5 32GB 2026년 들어 약 2배·+110% 상승, TrendForce는 4Q26 범용 DRAM 계약가 +10~15% QoQ 전망. 서버 RDIMM GB당 $29~41로 공급부족 심화.",
-      "tag": "실제"
+      "status": "amber",
+      "summary": "AI 수요로 DRAM·HBM 업사이클 자체는 유지로 추정되나, MU(-23.6%)·메모리株 급락은 가격 피크·수요 리프라이싱 우려를 시사.",
+      "tag": "추정"
     },
     {
       "name": "WFE/장비 수주",
       "status": "amber",
-      "summary": "AMAT(+11.4%)·LRCX(+12.7%)·ASML(+4.9%) 7D 반등했으나 30D는 여전히 마이너스. 신규 수주 데이터 미확인으로 방향성 혼재.",
+      "summary": "ASML·AMAT·LRCX 동반 급락(-15~19% 7D). 대중 선적·장비 통제 강화가 중국향 수주 추가 둔화 요인으로 작용할 가능성.",
       "tag": "추정"
     },
     {
       "name": "AI capex",
-      "status": "green",
-      "summary": "빅4 Q3 2026 capex 2,019억 달러로 +107.6% YoY, 영업현금흐름의 115% 수준. 2026년 가이던스 합산 $720~740B.",
-      "tag": "실제"
+      "status": "amber",
+      "summary": "하이퍼스케일러 capex는 높은 수준 유지로 추정되나, 이번 주 급락은 지속가능성·과잉투자 우려의 반영으로 해석됨.",
+      "tag": "추정"
     }
   ],
   "customChipSignal": {
     "name": "자체칩(ASIC) 동향",
-    "status": "green",
-    "summary": "AVGO 7D +18.2%·MRVL +11.0%로 커스텀 실리콘 모멘텀 강세. 하이퍼스케일러 자체칩 수요가 GPU 독주를 견제하며 가속되는 흐름으로 해석되나 금주 구체 수주 공시는 미확인.",
-    "tag": "추정"
+    "status": "amber",
+    "summary": "범용 GPU 급락 속 AVGO는 상대적 선방(7D -12.3%, 30D -5.8%)으로 커스텀 실리콘 수요 방어력을 시사하나, MRVL은 급락(30D -45.3%)해 ASIC 진영 내 차별화가 뚜렷.",
+    "tag": "실제"
   },
   "intelScenario": {
     "current": "Base",
-    "rationale": "INTC는 7D +6.0%로 반등했고 Mercury Research 기준 데스크톱 점유율 약 70% 회복(2025년 이후 첫 전체 x86 점유율 반등)이 긍정적. 다만 서버 CPU 점유율은 AMD에 계속 내주며(AMD 35.5%) 30D -37.4%의 약세가 보여주듯 파운드리 외부 고객·18A 수율 입증은 여전히 미확인 과제.",
-    "keyTrigger": "18A(Panther Lake/Clearwater Forest) 신규 외부 파운드리 고객 확보 또는 수율 지표 공개 여부"
+    "rationale": "수출통제 격화·리쇼어링 정책 흐름은 구조적 우호 요인이나, INTC는 섹터 폭락 속 30D -40%로 동반 약세. 18A 램프·외부 파운드리 고객 확보가 아직 '증명' 단계여서 Bull 전환 근거는 부족하다.",
+    "keyTrigger": "18A(Panther Lake) 외부 대형 파운드리 고객 수주 확정 여부 — 가설 검증의 분수령",
+    "tag": "추정"
   },
   "topNews": [
     {
-      "headline": "젠슨 황 스캔들 여파…美 의회 대중 반도체 수출통제 추가 강화 기류",
-      "summary": "황 전 CEO 스캔들 이후 미 의회에서 대중 칩·장비 수출통제를 더 조이자는 공감대가 커졌고, 중국은 11월 13일 공급망 교란을 이유로 반대 입장을 밝혔다. NVDA는 7D -12.7% 급락했다.",
-      "implication": "지정학 리스크 프리미엄 확대로 AI 가속기 리더주의 변동성 상단 지속.",
+      "headline": "엔비디아 젠슨 황 CEO 스캔들·사임, 수출통제 집행 책임론으로 비화",
+      "summary": "엔비디아 전 CEO 관련 스캔들과 러트닉 상무장관의 대중국 칩 수출 감독 부실 논란이 겹치며 초당적 통제 강화 압박이 재점화됐다. 의회는 NDAA에 라이선스 심사·차단 권한을 담으려 추진 중이다.",
+      "implication": "정책 리스크 프리미엄 상승 — 엔비디아·중국 익스포저株 전반에 밸류에이션 압박.",
       "tag": "실제"
     },
     {
-      "headline": "DRAM 슈퍼사이클 본격화…4Q26 계약가 두 자릿수 상승 전망",
-      "summary": "AI 수요로 DDR5 가격이 연초 대비 약 2배 뛰었고, TrendForce는 4Q26 범용 DRAM 계약가가 전분기比 10~15% 오를 것으로 봤다. MU는 7D +12.8%로 강세.",
-      "implication": "메모리 사이클 상단 진입—MU·HBM 밸류체인 실적 레버리지 확대.",
+      "headline": "미 상무부 '원격접속' 수출통제 신설, TSMC·삼성 대중 선적 중단",
+      "summary": "11월 신규 규칙으로 역외 데이터센터를 통한 중국의 원격 컴퓨트 접근까지 라이선스 대상이 됐고, TSMC·삼성은 스마트폰·16nm 등 소비자칩까지 대중 선적을 중단했다. 엔비디아는 호퍼·H200의 대중 선적도 중단했다.",
+      "implication": "봉쇄가 AI칩을 넘어 범용·파운드리 매출로 확산 — 아시아 제조 익스포저 리스크 확대.",
       "tag": "실제"
     },
     {
-      "headline": "하이퍼스케일러 Q3 capex 사상 최대…TSMC는 OpenAI·Anthropic에 투자",
-      "summary": "빅4 Q3 2026 capex가 2,019억 달러로 전년比 2배 이상 급증했고, TSMC 이사회는 OpenAI·Anthropic에 최대 10억 달러 투자를 승인하며 AI 생태계 내재화에 나섰다.",
-      "implication": "AI 투자 사이클 지속—장비·파운드리·메모리 수요 가시성 유지.",
+      "headline": "트럼프-시진핑 선전 회동, AI·수출통제가 의제…베센트 '현행 유지'",
+      "summary": "양국 정상이 선전에서 회동해 AI와 수출통제를 논의했다. 베센트 재무장관은 대중 통제를 현행 유지하며 H200을 허용 임계로 재확인했으나, 엔비디아는 더 이상 H200을 중국에 선적하지 않는다.",
+      "implication": "정책 불확실성 지속 — 완화/강화 양방향 헤드라인 리스크가 변동성을 키움.",
       "tag": "실제"
     }
   ],
-  "qualUpdatedAt": "2026-11-16 05:36",
+  "qualUpdatedAt": "2026-11-23 06:42",
   "aiCpu": {
     "dates": [
-      "2026-05-11",
       "2026-05-18",
       "2026-05-25",
       "2026-06-01",
@@ -684,68 +692,68 @@
       "2026-10-19",
       "2026-10-26",
       "2026-11-02",
-      "2026-11-09"
+      "2026-11-09",
+      "2026-11-16"
     ],
     "gpuIdx": [
       100.0,
-      101.32,
-      104.89,
-      110.27,
-      113.05,
-      121.98,
-      107.45,
-      103.38,
-      107.1,
-      94.72,
-      97.23,
-      95.65,
-      107.98,
-      106.05,
-      105.41,
-      102.01,
-      104.36,
-      105.29,
-      107.08,
-      110.5,
-      113.95,
-      114.33,
-      100.56,
-      99.67,
-      93.02,
-      77.4,
-      81.0
+      103.45,
+      107.57,
+      110.04,
+      118.49,
+      104.56,
+      100.9,
+      104.98,
+      93.37,
+      95.83,
+      94.35,
+      106.34,
+      104.28,
+      103.24,
+      100.23,
+      102.52,
+      103.15,
+      104.79,
+      107.9,
+      111.22,
+      111.53,
+      98.47,
+      97.53,
+      91.45,
+      76.66,
+      79.92,
+      64.83
     ],
     "cpuIdx": [
       100.0,
-      122.32,
-      132.01,
-      121.7,
-      139.07,
-      153.33,
-      133.59,
-      127.83,
-      129.05,
-      110.67,
-      110.75,
-      103.27,
-      114.17,
-      116.38,
-      103.58,
-      102.11,
-      107.07,
-      114.31,
-      121.21,
-      136.72,
-      135.4,
-      122.32,
-      105.4,
-      100.79,
-      92.65,
-      80.37,
-      90.62
+      107.12,
+      98.13,
+      112.54,
+      123.38,
+      109.23,
+      104.68,
+      105.5,
+      90.84,
+      91.17,
+      85.1,
+      93.47,
+      95.58,
+      85.26,
+      84.08,
+      88.11,
+      94.23,
+      100.09,
+      112.92,
+      111.83,
+      101.44,
+      87.46,
+      83.91,
+      76.68,
+      66.66,
+      75.39,
+      61.07
     ],
     "amdIntcRatio": [
-      3.899,
       3.901,
       4.5,
       4.703,
@@ -771,7 +779,8 @@
       5.943,
       7.676,
       7.979,
-      8.952
+      8.952,
+      8.276
     ],
     "gpuBasket": [
       "NVDA",
@@ -789,29 +798,29 @@
       {
         "name": "서버 CPU 점유율 (AMD vs Intel vs ARM)",
         "status": "amber",
-        "summary": "Mercury Research Q3 2026 기준 AMD 서버 점유율 35.5%(+1%p QoQ, +7.7%p YoY)로 상승 지속, Intel은 데스크톱 반등으로 전체 x86 점유율을 2025년 이후 처음 회복. 서버는 AMD 우위·클라이언트는 Intel 선방으로 혼재.",
-        "tag": "실제"
+        "summary": "AMD가 x86 서버 CPU 점유율을 지속 확대하고 ARM(그래비톤 등)도 침투 중인 것으로 추정 — Intel에는 구조적 역풍, 'AI→CPU 수요'의 수혜 귀속은 분산.",
+        "tag": "추정"
       },
       {
         "name": "AI 서버 호스트 CPU attach",
-        "status": "green",
-        "summary": "UBS 집계 Q3 2026 서버 CPU 출하 +31% YoY, 클라이언트 CPU가 예상보다 더 크게 감소한 가운데 서버만 강하게 성장. AI 빌드아웃이 호스트 CPU 수요로 파급되는 신호.",
-        "tag": "실제"
+        "status": "amber",
+        "summary": "AI 서버는 GPU 중심 구성으로 GPU당 호스트 CPU 탑재 비중이 낮아 attach 레버리지가 제한적인 것으로 추정 — 수량 증가는 있으나 GPU 대비 파급 약함.",
+        "tag": "추정"
       },
       {
         "name": "CPU 기반 AI 추론 확산",
         "status": "amber",
-        "summary": "소형모델·온프레미스 CPU 추론 수요가 서버 CPU 성장의 한 축으로 거론되나, 금주 이를 분리 입증하는 구체 데이터는 미확인.",
+        "summary": "소형모델·온프레미스·엣지에서 CPU 추론 수요가 점증하나 아직 보조적 동력에 머문 것으로 추정 — 주류 추론은 여전히 가속기 중심.",
         "tag": "추정"
       },
       {
         "name": "일반 서버 교체 사이클",
         "status": "amber",
-        "summary": "서버 CPU 출하는 강하나 PC·모바일 CPU는 10% 이상 감소해 범용 교체 수요 회복은 제한적. AI 특수와 일반 교체가 분리된 양상.",
+        "summary": "지연됐던 엔터프라이즈 일반 서버 리프레시 회복 조짐이 있으나 AI capex에 예산이 쏠려 본격 반등은 미확인으로 추정.",
         "tag": "추정"
       }
     ],
-    "verdict": "amber — AI 투자가 서버 호스트 CPU 수요(+31% YoY)로는 뚜렷이 파급되나, 수요가 서버·AI에 집중되고 PC·일반 교체는 부진해 아직 광범위한 CPU 수요 확산으로 단정하기엔 혼재."
+    "verdict": "amber — 혼재: CPU 수요는 소폭 파급되나 투자 우위는 여전히 GPU·가속기에 집중, 수혜도 AMD·ARM으로 분산되어 Intel 레버리지는 제한적."
   },
   "history": [
     {
@@ -1590,6 +1599,45 @@
       "aiCpuStatuses": [
         "amber",
         "green",
+        "amber",
+        "amber"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "prices": {
+        "NVDA": 125.53,
+        "INTC": 51.28,
+        "AMD": 424.39,
+        "MU": 594.51,
+        "AVGO": 304.41,
+        "TSM": 318.71,
+        "AMAT": 302.63,
+        "LRCX": 183.27,
+        "ASML": 1266.22,
+        "MRVL": 122.28,
+        "GFS": 35.56,
+        "AMKR": 30.24,
+        "ARM": 152.2,
+        "SMCI": 21.65,
+        "DELL": 278.02,
+        "VRT": 166.24
+      },
+      "scenarioProbs": {
+        "Base": 40,
+        "Bull": 15,
+        "Bear": 30,
+        "BlackSwan": 15
+      },
+      "amdIntcRatio": 8.276,
+      "cycleStatuses": [
+        "amber",
+        "amber",
+        "amber"
+      ],
+      "aiCpuStatuses": [
+        "amber",
+        "amber",
         "amber",
         "amber"
       ]
